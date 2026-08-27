@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf6ff;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #666;
+}
+
+main {
+    max-width: 700px;
+    margin: auto;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #2196f3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #1976d2;
+}
+
+.weather-card {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.weather-card h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.weather-icon {
+    font-size: 70px;
+    margin: 10px 0;
+}
+
+.weather-card h3 {
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.weather-card > p {
+    color: #666;
+    font-size: 18px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.weather-details span {
+    font-size: 28px;
+}
+
+.weather-details p {
+    color: #777;
+    margin: 8px 0;
+}
+
+.forecast {
+    background-color: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.forecast h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.forecast-days {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.day {
+    flex: 1;
+    text-align: center;
+    padding: 15px 5px;
+    border-radius: 12px;
+    background-color: #f5f9fc;
+}
+
+.day span {
+    display: block;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.day p {
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    .forecast-days {
+        flex-wrap: wrap;
+    }
+
+    .day {
+        min-width: 80px;
+    }
+
+    .weather-card h3 {
+        font-size: 40px;
+    }
+}
+
+.loading {
+    text-align: center;
+    display: none;
+    margin-bottom: 20px;
+    font-weight: bold;
+}

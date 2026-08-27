@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌤️ WeatherNow</h1>
+        <p>Your daily weather forecast</p>
+    </header>
+
+    <main>
+        <section class="search-box">
+            <input type="text" placeholder="Search for a city...">
+            <button>Search</button>
+        </section>
+<p class="loading">Loading weather data... ⏳</p>
+        <section class="weather-card">
+            <h2>Ibadan</h2>
+            <div class="weather-icon">☀️</div>
+            <h3>28°C</h3>
+            <p>Sunny</p>
+
+            <div class="weather-details">
+                <div>
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <strong>70%</strong>
+                </div>
+
+                <div>
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <strong>12 km/h</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast">
+            <h2>5-Day Forecast</h2>
+
+            <div class="forecast-days">
+            </div>
+        </section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
